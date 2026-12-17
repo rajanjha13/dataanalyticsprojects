@@ -37,7 +37,7 @@ Explore some of my featured projects. Each project folder contains detailed expl
 
 | Project Name                    | Status    | Key Skills Demonstrated                                        | View Project |
 | :------------------------------ | :-------: | :------------------------------------------------------------- | :----------: |
-| **Netflix Content Insights** 🎬 | Complete  | Data Cleaning, EDA, Visualization (Power BI/Python)            | [Explore](https://github.com/rajanjha13/Netflixcontentinsights) |
+| **Netflix Content Insights** 🎬 | Complete  | Data Cleaning, EDA, Visualization (Power BI/Python)            | [Explore](https://github.com/rajanjha13/dataanalyticsprojects/blob/main/Netflixcontentinsights/netflixcontentanalaysis.ipynb) |
 
 ---
 
